@@ -43,7 +43,7 @@ Notes
 
 ---
 
-## Rewards Summary
+## Stats Summary
 
 - [ ] View completed tasks
 - [ ] Track earned/spent points
