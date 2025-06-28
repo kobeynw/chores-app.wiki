@@ -13,8 +13,18 @@ This issue outlines the major feature areas (epics) for the MVP release of the C
 
 ## Profile Management (CURRENT)
 
-- [ ] Parent profile and dashboard
-- [ ] Child profile and dashboard
+Requirements
+
+- [ ] Parent profile
+- [ ] Parent dashboard
+- [ ] Child profile
+- [ ] Child dashboard
+
+Notes
+
+- Parent will register and then create child profiles
+- Parent will login on each separate device, and then the children will be able to select their personal profile
+- On opening the app, every user will be presented with options for each child, and a separate option for "I'm a parent" that requires a passcode or face ID
 
 ---
 
