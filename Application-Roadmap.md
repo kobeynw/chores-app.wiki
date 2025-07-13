@@ -15,9 +15,9 @@ This issue outlines the major feature areas (epics) for the MVP release of the C
 
 Requirements
 
-- [ ] Parent profile
-- [ ] Parent dashboard
-- [ ] Child profile
+- [x] Parent profile
+- [x] Parent dashboard
+- [x] Child profile
 - [ ] Child dashboard
 
 Notes
