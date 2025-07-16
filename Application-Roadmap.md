@@ -16,9 +16,10 @@ This issue outlines the major feature areas (epics) for the MVP release of the C
 Requirements
 
 - [x] Parent profile
-- [x] Parent dashboard
+- [x] Parent dashboard skeleton
 - [x] Child profile
-- [ ] Child dashboard
+- [x] Child dashboard skeleton
+- [ ] Add children and view/edit individual profile details/settings
 
 Notes
 
@@ -33,13 +34,17 @@ Notes
 - [ ] Task creation and assignment (parents)
 - [ ] View and complete tasks (children)
 - [ ] Task approval (parents)
+- [ ] Task calendar (editable by parents, viewable by children)
 
 ---
 
 ## Rewards Shop
 
-- [ ] Create and customize rewards
-- [ ] Children can save for and redeem rewards
+- [ ] Create and customize points rewards (parents)
+- [ ] Show archived rewards (parents)
+- [ ] save for and redeem points rewards (children)
+- [ ] save for and redeem XP rewards (children)
+- [ ] XP levels and avatars (children)
 
 ---
 
@@ -48,5 +53,14 @@ Notes
 - [ ] View completed tasks
 - [ ] Track earned/spent points
 - [ ] View redeemed rewards
+
+---
+
+## Settings
+
+- [ ] Settings screen (parents)
+- [ ] I Need Help modal (parents and children)
+- [ ] Give Feedback screen (parents)
+- [ ] Premium purchase/cancelation screen (parents)
 
 ---
