@@ -6,4 +6,8 @@
 
 ## AWS S3 storage
 
+## Subscription plan through Apple/Google
+
+## Analytics
+
 ## Marketing
