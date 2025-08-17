@@ -19,7 +19,7 @@ Requirements
 - [x] Parent dashboard skeleton
 - [x] Child profile
 - [x] Child dashboard skeleton
-- [ ] Add children and view/edit individual profile details/settings
+- [x] Add children and view/edit individual profile details
 
 Notes
 
