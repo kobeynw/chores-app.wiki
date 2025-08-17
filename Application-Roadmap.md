@@ -11,7 +11,7 @@ This issue outlines the major feature areas (epics) for the MVP release of the C
 
 ---
 
-## Profile Management (CURRENT)
+## Profile Management
 
 Requirements
 
@@ -29,7 +29,7 @@ Notes
 
 ---
 
-## Task System
+## Task System (CURRENT)
 
 - [ ] Task creation and assignment (parents)
 - [ ] View and complete tasks (children)
