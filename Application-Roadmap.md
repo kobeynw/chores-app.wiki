@@ -36,6 +36,14 @@ Notes
 - [ ] Task approval (parents)
 - [ ] Task calendar (editable by parents, viewable by children)
 
+Notes
+
+- Tasks need to have a title, description, points, xp
+- Tasks will have one or more of the following additional fields, in specific combinations, to represent when and how often the task is assigned: frequency, due_date, day_of_week, days_of_week, start_date, end_date
+- Creating and assigning tasks will update entries in the Chores and Chore Assignments tables
+- Completing tasks will update entries in the Chore Assignments table, and alert the parent to approve them
+- Approving tasks will grant that child points and XP, which will need to update the child's entry in the Children table
+
 ---
 
 ## Rewards Shop
