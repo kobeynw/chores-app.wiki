@@ -72,3 +72,18 @@ Notes
 - [ ] Premium purchase/cancelation screen (parents)
 
 ---
+
+## Polish
+
+- [ ] Color palette, color distribution, gradients, and shadows
+- [ ] Font style, size, and weight
+- [ ] Verbage, word clarity, conciseness, intention
+- [ ] Element spacing and alignment
+- [ ] Visual effects and transitions
+- [ ] Consistent, clean icons
+- [ ] Character animations and variations
+- [ ] Haptic feedback and sound effects
+- [ ] Empty states, loading states
+- [ ] Ways to celebrate progress, completion, consistency
+
+---
